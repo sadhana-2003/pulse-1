@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaaS Reviews Scraper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SaaS Reviews Scraper</h1>
+    <form id="scraperForm">
+      <label>Company Name:
+        <input type="text" id="company" required>
+      </label>
+      <label>Start Date:
+        <input type="date" id="startDate" required>
+      </label>
+      <label>End Date:
+        <input type="date" id="endDate" required>
+      </label>
+      <label>Source:
+        <select id="source" required>
+          <option value="g2">G2</option>
+          <option value="capterra">Capterra</option>
+          <option value="trustradius">TrustRadius</option>
+        </select>
+      </label>
+      <button type="submit">Fetch Reviews</button>
+    </form>
+
+    <h2>Results</h2>
+    <pre id="output"></pre>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
